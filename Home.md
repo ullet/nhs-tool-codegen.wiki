@@ -3,6 +3,7 @@ The aim is to "reproduce" the NHS Choices "myth buster" tools in a non-Flash for
 
 ## The Alcohol myth buster tool
 ![Intro screen](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/intro.png)  
+Each tool has a short list of links to related information.  These links can be accessed at any point in the quiz by clicking the "i" icon in the top-right corner.  Clicking back will return the player to the previous point in the quiz.  
 ![More info links](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/more_info.png)  
 ![Question 1](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/question_1.png)  
 ![Answer 1](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/answer_1.png)  
