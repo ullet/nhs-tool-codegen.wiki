@@ -1,5 +1,3 @@
-### What is this project about?
-
 *"Exploring the potential benefits of code generation and Domain Specific Languages (DSLs) to reduce 
 duplication of effort and improve quality"*
 
