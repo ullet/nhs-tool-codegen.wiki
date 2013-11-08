@@ -102,3 +102,5 @@ The [[myth buster definition|DSL example]] is used to generate HTML markup ("the
         <!-- other questions omitted for succinctness -->
       </div>
     </div>
+
+If you [[view the generated HTML in a browser|Generated HTML rendered by browser]], the result is almost presentable as is, which is convenient for reviewing the generated content without having to navigate back and forth within the interactive tool.
