@@ -1,4 +1,4 @@
-[View on NHS Choices](http://www.nhs.uk/Tools/Pages/alcohol-myths.aspx?Tag=Myth+busters)
+[View the Alcohol myth buster on NHS Choices](http://www.nhs.uk/Tools/Pages/alcohol-myths.aspx?Tag=Myth+busters)
 
 The myth buster starts with an introduction screen consisting of a short descriptive blurb, an illustrative image, and a big button to start the quiz: "Do you know the facts?"  
 ![Intro screen](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/intro.png)  
