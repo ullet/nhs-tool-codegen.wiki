@@ -1,6 +1,6 @@
 ### What is this project about?
 
-*"Exploring the potential benefits of code generation and Domain Specific Languages (DSLs) to reduce 
+*"Exploring the potential benefits of code generation and [Domain Specific Languages](http://martinfowler.com/bliki/DomainSpecificLanguage.html) (DSLs) to reduce 
 duplication of effort and improve quality"*
 
 In the worlds of software development we too often find ourselves producing repetitive "boilerplate" code.
@@ -11,9 +11,8 @@ A potential use of code generation is in the creation of simple quizzes and ques
 These "Myth busters" follow a common pattern of true-or-false questions about a health topic, such as 
 alcohol or hair loss, plus a list of links to more in-depth information about the topic.
 
-This project explores using Ruby to create an [internal DSL](http://martinfowler.com/bliki/DomainSpecificLanguage.html)
-to define the "code" to be generated.  The "code" in this case is HTML markup that is combined with static (i.e. not 
-generated) JavaScript/jQuery to create the complete interactive quiz.
+This project explores using Ruby to [[create an internal DSL|DSL example]]
+to define the "code" to be generated.  [[The "code"|Generated code example]] in this case is HTML markup that is combined with static (i.e. not generated) JavaScript/jQuery to create the complete interactive quiz.
 
 For the first iteration, the NHS Choices [["Alcohol"|alcohol myth buster]]
 and ["Food allergy"](http://www.nhs.uk/Tools/Pages/Food-allergy-myth-buster.aspx?Tag=Myth+busters) myth busters will be 
