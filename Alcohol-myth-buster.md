@@ -8,7 +8,10 @@ The questions take the form of a statement ("The sky is blue.") that may or may 
 ![Question 1](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/question_1.png)  
 Whether or not the player answered correctly, each question is followed by a paragraph or two explaining what "the truth is", i.e. give the facts.  
 ![Answer 1](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/answer_1.png)  
+The arrow icons navigate back and forth between questions, allowing players to go back to an early question, move on to the next question or skip over the answer to a question.  
 ![Question 2](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/question_2.png)  
+  
 ...  
   
+After answering or navigating through all the questions, the quiz ends on the explanation for the final question.  The player's score is not tallied and there is not a final "Congratulations! You scored 10 out of 12" message; the focus is on presenting the facts not judging how smart the player is.  
 ![The last screen](//raw.github.com/wiki/ullet/nhs-tool-codegen/images/ss/the_end.png)
