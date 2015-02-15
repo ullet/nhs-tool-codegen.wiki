@@ -17,3 +17,5 @@ to define the "code" to be generated.  [[The "code"|Generated code example]] in 
 For the first iteration, the NHS Choices [["Alcohol"|alcohol myth buster]]
 and ["Food allergy"](http://www.nhs.uk/Tools/Pages/Food-allergy-myth-buster.aspx?Tag=Myth+busters) myth busters will be 
 used as the basis, with the aim of creating a JavaScript version with comparable functionality, albeit not so pretty.
+
+A [demo is available](http://ullet.github.io/nhs-tool-codegen-demo/) of the generated tools.
